@@ -1,0 +1,902 @@
+{
+ "library": {
+  "count": 0,
+  "connected": 0,
+  "files": []
+ },
+ "reset_role": "ipst",
+ "provider": "mock",
+ "model": "mock",
+ "seeded": false,
+ "storage": "local",
+ "aws": null,
+ "segments": [],
+ "sources": [],
+ "sources_of_growth": [],
+ "taxonomy": {
+  "placeholder": false,
+  "status": "approved source document, extracted verbatim",
+  "items": [
+   {
+    "id": "B01",
+    "name": "Availability Heuristic",
+    "definition": "As humans, we judge the likelihood and importance of events by the ease with which they come to mind, causing us to overestimate the likelihood or importance of dramatic and more recent events and underestimate the likelihood or importance less recent or less memorable ones.",
+    "usage_note": null
+   },
+   {
+    "id": "B02",
+    "name": "Categorical Thinking",
+    "definition": "As humans, our tendency to categorize things and people (using arbitrary thresholds) causes us to exaggerate differences across categories and minimize differences within them.",
+    "usage_note": null
+   },
+   {
+    "id": "B03",
+    "name": "Functional Fixedness",
+    "definition": "As humans, we struggle to use familiar objects or concepts in novel or unconventional ways. So, once we use a product in one situation, we may not think it is useful or appropriate for a different situation.",
+    "usage_note": null
+   },
+   {
+    "id": "B04",
+    "name": "Single Cause Effect",
+    "definition": "As humans, we sometimes think a complex situation, event, set of symptoms, or result is caused by a single thing, leading us to oversimplify problems and pursue misguided solutions.",
+    "usage_note": "* Use rarely because it is often possible to identify a more precise bias or heuristic."
+   },
+   {
+    "id": "B05",
+    "name": "Focusing Effect",
+    "definition": "As humans, we often pay attention to one salient, emotional, or personally relevant factor of an event or decision at the expense of other factors, skewing our decision making.",
+    "usage_note": null
+   },
+   {
+    "id": "B06",
+    "name": "Ambiguity Aversion",
+    "definition": "As humans, we prefer certainty and knowing what to expect and tend to undervalue or avoid options that are ambiguous, uncertain, or have missing information.",
+    "usage_note": null
+   },
+   {
+    "id": "B07",
+    "name": "Affect Heuristic",
+    "definition": "As humans, our decision making is heavily influenced by our current mood, emotional state, or feelings, which cause us to overlook important factors and considerations.",
+    "usage_note": "* Use rarely because it is often possible to identify a more precise bias or heuristic."
+   },
+   {
+    "id": "B08",
+    "name": "Loss Aversion",
+    "definition": "As humans, we feel the sting of a loss more deeply than the joy of a similar gain, so even small perceived losses can be enough to prevent us from choosing an alternative that would be better overall.",
+    "usage_note": null
+   },
+   {
+    "id": "B09",
+    "name": "Adaptation",
+    "definition": "As humans, our dissatisfaction with a situation fades as we experience more of the same bad situation, decreasing our desire to change the situation.",
+    "usage_note": null
+   },
+   {
+    "id": "B10",
+    "name": "Diminishing Marginal Utility",
+    "definition": "As humans, each additional unit of gain is perceived as less valuable, so we tend to undervalue gains beyond the improvement we have already experienced.",
+    "usage_note": null
+   },
+   {
+    "id": "B11",
+    "name": "Hyperbolic Discounting",
+    "definition": "As humans, we tend to choose smaller, immediate rewards over larger, future rewards, causing us to devalue (or be comfortable with) choices that have longer-term benefits (or consequences).",
+    "usage_note": null
+   },
+   {
+    "id": "B12",
+    "name": "Hassle Factors",
+    "definition": "As humans, we tend to avoid tasks that involve hassle (time and effort), especially when lower hassle options exist, causing us to forgo or delay the use of options we rationally know are high value.",
+    "usage_note": "** Use rarely because it is difficult for NVS to solve for this heuristic."
+   },
+   {
+    "id": "B13",
+    "name": "Empathy Gap",
+    "definition": "As humans, it is difficult to fully understand what someone else is going through. Even if we understand the nature of their struggle, we may not understand the magnitude, so we miss opportunities to help them.",
+    "usage_note": null
+   },
+   {
+    "id": "B14",
+    "name": "Illusion of Transparency",
+    "definition": "As humans, we assume people can tell exactly how we feel inside or what's important to us, resulting in under communication and misunderstandings.",
+    "usage_note": null
+   },
+   {
+    "id": "B15",
+    "name": "Social Desirability Bias",
+    "definition": "As humans, we tend to be agreeable and respond to questions or behave in ways we believe will be viewed favorably by others causing us to not share our real thoughts even when we should.",
+    "usage_note": null
+   },
+   {
+    "id": "B16",
+    "name": "Social Norms",
+    "definition": "As humans, we look to others to determine how we should act and those norms can prevent us from doing what is truly needed and appropriate.",
+    "usage_note": null
+   }
+  ]
+ },
+ "rubric": {
+  "placeholder": false,
+  "status": "approved source document, extracted verbatim"
+ },
+ "lenses": {
+  "gm": "Commercial / GM lens",
+  "medical": "Medical & Evidence lens",
+  "market_access": "Market Access lens"
+ },
+ "lens_summaries": {
+  "gm": "Reviews the strategy the way a business-owner role would: is the ambition worth it, and is the path to growth credible?",
+  "medical": "Reviews whether the strategy is grounded in evidence and whether evidence gaps are faced honestly.",
+  "market_access": "Reviews whether the prioritized populations can actually get and stay on therapy."
+ },
+ "workspace": {
+  "human": {
+   "lsa": {
+    "text": "",
+    "released": false
+   },
+   "amb": {
+    "text": "",
+    "released": false
+   },
+   "sog": {
+    "text": "",
+    "released": false
+   },
+   "met": {
+    "text": "",
+    "released": false
+   }
+  },
+  "gaps": {
+   "status": "none",
+   "gaps": [],
+   "run_id": null,
+   "revision_pending": false
+  },
+  "branch": {
+   "status": "none",
+   "branch": null,
+   "bias": null,
+   "biases": [],
+   "source_ids": [],
+   "run_id": null
+  },
+  "insight": {
+   "status": "none",
+   "text": null,
+   "run_id": null
+  },
+  "brutal_truths": [],
+  "mobs": [],
+  "mob_status": "none",
+  "mob_scores": {},
+  "mob_zero": {},
+  "mobs_edited_after_approval": false,
+  "pfs": {},
+  "product_context": "",
+  "sources": []
+ },
+ "runs": {
+  "behavior_gap": null,
+  "five_whys": null,
+  "human_insights": null,
+  "mob_rubric": null,
+  "pfs": {},
+  "red_team": null,
+  "red_team_by_scope": {
+   "amb_sog": null,
+   "sog_di": null,
+   "di_bt": null,
+   "bt_mob": null,
+   "mob_pfs": null,
+   "pfs_met": null,
+   "end_to_end": null
+  },
+  "reviewer_lens": {
+   "gm": null,
+   "medical": null,
+   "market_access": null
+  }
+ },
+ "agent_reads": {
+  "behavior_gap": [
+   "lsa",
+   "amb",
+   "sog"
+  ],
+  "five_whys": [
+   "sog"
+  ],
+  "human_insights": [
+   "di"
+  ],
+  "mob_rubric": [
+   "bt",
+   "sog"
+  ],
+  "pfs": [
+   "bt",
+   "mob"
+  ]
+ },
+ "readiness": {
+  "status": "none"
+ },
+ "red_team_checks": [
+  {
+   "key": "amb_sog",
+   "rt": "RT1",
+   "name": "SoG / WoG prioritization challenge",
+   "span": "02 \u2192 03",
+   "go": "c4"
+  },
+  {
+   "key": "sog_di",
+   "rt": "RT2",
+   "name": "Deep Insight evidence check",
+   "span": "03 \u2192 04",
+   "go": "d1"
+  },
+  {
+   "key": "di_bt",
+   "rt": "RT3",
+   "name": "Brutal Truth \u201cbrutality\u201d test",
+   "span": "04 \u2192 05",
+   "go": "e1"
+  },
+  {
+   "key": "bt_mob",
+   "rt": "RT4",
+   "name": "MoB coherence audit",
+   "span": "05 \u2192 06",
+   "go": "e2"
+  },
+  {
+   "key": "mob_pfs",
+   "rt": "RT5",
+   "name": "PFS coverage check",
+   "span": "06 \u2192 07",
+   "go": "f1"
+  },
+  {
+   "key": "pfs_met",
+   "rt": "RT6",
+   "name": "Metric stress test",
+   "span": "07 \u2192 08",
+   "go": "f2"
+  },
+  {
+   "key": "end_to_end",
+   "rt": "RT7",
+   "name": "Final strategy check",
+   "span": "Before review",
+   "go": "g1"
+  }
+ ],
+ "decisions": [],
+ "automation": {
+  "enabled": false,
+  "role": "ipst"
+ },
+ "llm_provider": "mock",
+ "guardrail": {
+  "configured": false
+ },
+ "five_whys_branch_range": {
+  "min": 3,
+  "max": 5
+ },
+ "handoffs": [],
+ "thread": {
+  "blocks": [
+   {
+    "id": "lsa",
+    "name": "Landscape & situational analysis",
+    "workflow": "Insights & Growth",
+    "screen": "c2",
+    "owner": "ipst",
+    "agents": [],
+    "human_only": true,
+    "soft": [],
+    "status": "ready",
+    "steps": [
+     {
+      "key": "lsa",
+      "label": "Release the landscape and situational analysis",
+      "block": "lsa",
+      "owner": "insights",
+      "agent": "",
+      "status": "ready",
+      "waiting_on": [],
+      "requires": [],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "decider": "insights"
+     }
+    ],
+    "text": "",
+    "release": null
+   },
+   {
+    "id": "amb",
+    "name": "Ambition & value proposition",
+    "workflow": "Insights & Growth",
+    "screen": "c3",
+    "owner": "ipst",
+    "agents": [],
+    "human_only": true,
+    "soft": [],
+    "status": "waiting",
+    "steps": [
+     {
+      "key": "amb",
+      "label": "Endorse the ambition and value proposition",
+      "block": "amb",
+      "owner": "ipst",
+      "agent": "",
+      "status": "waiting",
+      "waiting_on": [
+       "Release the landscape and situational analysis"
+      ],
+      "requires": [
+       "lsa"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "decider": "ipst"
+     }
+    ],
+    "text": "",
+    "release": null
+   },
+   {
+    "id": "sog",
+    "name": "Sources & waves of growth",
+    "workflow": "Insights & Growth",
+    "screen": "c4",
+    "owner": "ipst",
+    "agents": [
+     "behavior_gap"
+    ],
+    "human_only": false,
+    "soft": [],
+    "status": "waiting",
+    "steps": [
+     {
+      "key": "sog",
+      "label": "Define sources and waves of growth",
+      "block": "sog",
+      "owner": "ipst",
+      "agent": "",
+      "status": "waiting",
+      "waiting_on": [
+       "Endorse the ambition and value proposition"
+      ],
+      "requires": [
+       "amb"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "decider": "ipst"
+     },
+     {
+      "key": "gaps",
+      "label": "Behavior gaps ready for 5 Whys",
+      "block": "sog",
+      "owner": "insights",
+      "agent": "behavior_gap",
+      "status": "waiting",
+      "waiting_on": [
+       "Define sources and waves of growth"
+      ],
+      "requires": [
+       "sog"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "progress": null,
+      "decider": "insights",
+      "gate": null
+     }
+    ],
+    "text": "",
+    "release": null
+   },
+   {
+    "id": "di",
+    "name": "Deep insights",
+    "workflow": "Insights & Growth",
+    "screen": "d1",
+    "owner": "ipst",
+    "agents": [
+     "five_whys",
+     "human_insights"
+    ],
+    "human_only": false,
+    "soft": [],
+    "status": "waiting",
+    "steps": [
+     {
+      "key": "whys",
+      "label": "Causal branches (5 Whys)",
+      "block": "di",
+      "owner": "insights",
+      "agent": "five_whys",
+      "status": "waiting",
+      "waiting_on": [
+       "Behavior gaps ready for 5 Whys"
+      ],
+      "requires": [
+       "gaps"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "progress": null,
+      "decider": "insights"
+     },
+     {
+      "key": "branch",
+      "label": "Choose branch and bias",
+      "block": "di",
+      "owner": "ipst",
+      "agent": "",
+      "status": "waiting",
+      "waiting_on": [
+       "Causal branches (5 Whys)"
+      ],
+      "requires": [
+       "whys"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "decider": "ipst",
+      "gate": null
+     },
+     {
+      "key": "insight",
+      "label": "Select the human insight",
+      "block": "di",
+      "owner": "ipst",
+      "agent": "human_insights",
+      "status": "waiting",
+      "waiting_on": [
+       "Choose branch and bias"
+      ],
+      "requires": [
+       "branch"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "progress": null,
+      "decider": "ipst",
+      "gate": null
+     }
+    ],
+    "text": "",
+    "release": null
+   },
+   {
+    "id": "bt",
+    "name": "Brutal truths",
+    "workflow": "Hurdles & Imperatives",
+    "screen": "e1",
+    "owner": "ipst",
+    "agents": [],
+    "human_only": true,
+    "soft": [],
+    "status": "waiting",
+    "steps": [
+     {
+      "key": "bt",
+      "label": "Write and agree the brutal truths",
+      "block": "bt",
+      "owner": "ipst",
+      "agent": "",
+      "status": "waiting",
+      "waiting_on": [
+       "Select the human insight"
+      ],
+      "requires": [
+       "insight"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "decider": "ipst"
+     }
+    ],
+    "text": "",
+    "release": null
+   },
+   {
+    "id": "mob",
+    "name": "Make-or-Breaks",
+    "workflow": "Hurdles & Imperatives",
+    "screen": "e2",
+    "owner": "ipst",
+    "agents": [
+     "mob_rubric"
+    ],
+    "human_only": false,
+    "soft": [
+     "bt"
+    ],
+    "status": "waiting",
+    "steps": [
+     {
+      "key": "mob",
+      "label": "Score and approve the MoB set",
+      "block": "mob",
+      "owner": "ipst",
+      "agent": "mob_rubric",
+      "status": "waiting",
+      "waiting_on": [
+       "Define sources and waves of growth"
+      ],
+      "requires": [
+       "sog"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "progress": null,
+      "decider": "ipst",
+      "gate": null
+     }
+    ],
+    "text": "",
+    "release": null
+   },
+   {
+    "id": "pfs",
+    "name": "Product functional strategies",
+    "workflow": "Formulations & Measures",
+    "screen": "f1",
+    "owner": "functional",
+    "agents": [
+     "pfs"
+    ],
+    "human_only": false,
+    "soft": [],
+    "status": "waiting",
+    "steps": [
+     {
+      "key": "pfs",
+      "label": "Draft and finalize PFS per MoB",
+      "block": "pfs",
+      "owner": "functional",
+      "agent": "pfs",
+      "status": "waiting",
+      "waiting_on": [
+       "Score and approve the MoB set"
+      ],
+      "requires": [
+       "mob"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "progress": null,
+      "decider": "functional",
+      "gate": null
+     }
+    ],
+    "text": "",
+    "release": null
+   },
+   {
+    "id": "met",
+    "name": "MoB metrics",
+    "workflow": "Formulations & Measures",
+    "screen": "f2",
+    "owner": "functional",
+    "agents": [],
+    "human_only": true,
+    "soft": [],
+    "status": "waiting",
+    "steps": [
+     {
+      "key": "met",
+      "label": "Define the MoB metrics",
+      "block": "met",
+      "owner": "functional",
+      "agent": "",
+      "status": "waiting",
+      "waiting_on": [
+       "Draft and finalize PFS per MoB"
+      ],
+      "requires": [
+       "pfs"
+      ],
+      "released_at": null,
+      "running": false,
+      "stale_because": [],
+      "decider": "functional"
+     }
+    ],
+    "text": "",
+    "release": null
+   }
+  ],
+  "steps": {
+   "lsa": {
+    "key": "lsa",
+    "label": "Release the landscape and situational analysis",
+    "block": "lsa",
+    "owner": "insights",
+    "agent": "",
+    "status": "ready",
+    "waiting_on": [],
+    "requires": [],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "decider": "insights"
+   },
+   "amb": {
+    "key": "amb",
+    "label": "Endorse the ambition and value proposition",
+    "block": "amb",
+    "owner": "ipst",
+    "agent": "",
+    "status": "waiting",
+    "waiting_on": [
+     "Release the landscape and situational analysis"
+    ],
+    "requires": [
+     "lsa"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "decider": "ipst"
+   },
+   "sog": {
+    "key": "sog",
+    "label": "Define sources and waves of growth",
+    "block": "sog",
+    "owner": "ipst",
+    "agent": "",
+    "status": "waiting",
+    "waiting_on": [
+     "Endorse the ambition and value proposition"
+    ],
+    "requires": [
+     "amb"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "decider": "ipst"
+   },
+   "gaps": {
+    "key": "gaps",
+    "label": "Behavior gaps ready for 5 Whys",
+    "block": "sog",
+    "owner": "insights",
+    "agent": "behavior_gap",
+    "status": "waiting",
+    "waiting_on": [
+     "Define sources and waves of growth"
+    ],
+    "requires": [
+     "sog"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "progress": null,
+    "decider": "insights",
+    "gate": null
+   },
+   "whys": {
+    "key": "whys",
+    "label": "Causal branches (5 Whys)",
+    "block": "di",
+    "owner": "insights",
+    "agent": "five_whys",
+    "status": "waiting",
+    "waiting_on": [
+     "Behavior gaps ready for 5 Whys"
+    ],
+    "requires": [
+     "gaps"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "progress": null,
+    "decider": "insights"
+   },
+   "branch": {
+    "key": "branch",
+    "label": "Choose branch and bias",
+    "block": "di",
+    "owner": "ipst",
+    "agent": "",
+    "status": "waiting",
+    "waiting_on": [
+     "Causal branches (5 Whys)"
+    ],
+    "requires": [
+     "whys"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "decider": "ipst",
+    "gate": null
+   },
+   "insight": {
+    "key": "insight",
+    "label": "Select the human insight",
+    "block": "di",
+    "owner": "ipst",
+    "agent": "human_insights",
+    "status": "waiting",
+    "waiting_on": [
+     "Choose branch and bias"
+    ],
+    "requires": [
+     "branch"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "progress": null,
+    "decider": "ipst",
+    "gate": null
+   },
+   "bt": {
+    "key": "bt",
+    "label": "Write and agree the brutal truths",
+    "block": "bt",
+    "owner": "ipst",
+    "agent": "",
+    "status": "waiting",
+    "waiting_on": [
+     "Select the human insight"
+    ],
+    "requires": [
+     "insight"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "decider": "ipst"
+   },
+   "mob": {
+    "key": "mob",
+    "label": "Score and approve the MoB set",
+    "block": "mob",
+    "owner": "ipst",
+    "agent": "mob_rubric",
+    "status": "waiting",
+    "waiting_on": [
+     "Define sources and waves of growth"
+    ],
+    "requires": [
+     "sog"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "progress": null,
+    "decider": "ipst",
+    "gate": null
+   },
+   "pfs": {
+    "key": "pfs",
+    "label": "Draft and finalize PFS per MoB",
+    "block": "pfs",
+    "owner": "functional",
+    "agent": "pfs",
+    "status": "waiting",
+    "waiting_on": [
+     "Score and approve the MoB set"
+    ],
+    "requires": [
+     "mob"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "progress": null,
+    "decider": "functional",
+    "gate": null
+   },
+   "met": {
+    "key": "met",
+    "label": "Define the MoB metrics",
+    "block": "met",
+    "owner": "functional",
+    "agent": "",
+    "status": "waiting",
+    "waiting_on": [
+     "Draft and finalize PFS per MoB"
+    ],
+    "requires": [
+     "pfs"
+    ],
+    "released_at": null,
+    "running": false,
+    "stale_because": [],
+    "decider": "functional"
+   }
+  },
+  "edges": [
+   {
+    "from": "lsa",
+    "to": "amb",
+    "checkpoint": "",
+    "status": "none"
+   },
+   {
+    "from": "amb",
+    "to": "sog",
+    "checkpoint": "amb_sog",
+    "status": "pending"
+   },
+   {
+    "from": "sog",
+    "to": "di",
+    "checkpoint": "sog_di",
+    "status": "pending"
+   },
+   {
+    "from": "di",
+    "to": "bt",
+    "checkpoint": "di_bt",
+    "status": "pending"
+   },
+   {
+    "from": "bt",
+    "to": "mob",
+    "checkpoint": "bt_mob",
+    "status": "pending"
+   },
+   {
+    "from": "sog",
+    "to": "mob",
+    "checkpoint": "bt_mob",
+    "status": "pending"
+   },
+   {
+    "from": "mob",
+    "to": "pfs",
+    "checkpoint": "mob_pfs",
+    "status": "pending"
+   },
+   {
+    "from": "pfs",
+    "to": "met",
+    "checkpoint": "pfs_met",
+    "status": "pending"
+   }
+  ],
+  "tasks": [
+   {
+    "step": "lsa",
+    "block": "lsa",
+    "screen": "c2",
+    "owner": "insights",
+    "agent": "",
+    "kind": "write",
+    "title": "Release the landscape and situational analysis"
+   }
+  ],
+  "roles": {
+   "ipst": "Strategy owner (IPST)",
+   "insights": "Insights lead",
+   "functional": "Functional strategy owner"
+  }
+ }
+}
