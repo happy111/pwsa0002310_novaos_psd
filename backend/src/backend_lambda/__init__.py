@@ -1,0 +1,1 @@
+"""New stateless FastAPI implementation for AWS Lambda."""
